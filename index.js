@@ -14,7 +14,7 @@ try {
 }
 
 const app = express();
-const PORT = 3001;
+const PORT = process.env.PORT || 3001;
 const APOLLO_API_KEY = "quBz2pXAc6K3fmDumHxHXw";
 
 app.use(cors());
