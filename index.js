@@ -15,7 +15,7 @@ try {
 
 const app = express();
 const PORT = process.env.PORT || 3001;
-const APOLLO_API_KEY = "quBz2pXAc6K3fmDumHxHXw";
+const APOLLO_API_KEY = "YH9wTkHGphTR87fZ44Dy1A";
 
 app.use(cors());
 app.use(express.json());
